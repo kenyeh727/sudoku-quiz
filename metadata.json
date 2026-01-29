@@ -1,0 +1,5 @@
+{
+  "name": "PuzzleForge",
+  "description": "A niche puzzle book creator powered by Gemini. Generate Word Searches, Sudoku, Trivia, and Word Scrambles based on specific topics, arrange them into a book, and print to PDF for sale.",
+  "requestFramePermissions": []
+}
